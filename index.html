@@ -1,0 +1,145 @@
+{% extends "base.html" %}
+
+{% block title %}Career DNA | Discover Your Future{% endblock %}
+
+{% block content %}
+
+<!-- HERO SECTION -->
+<section class="hero neural-hero">
+
+    <div class="hero-content">
+
+        <p class="tag">
+            ✦ YOUR FUTURE STARTS HERE ✦
+        </p>
+
+        <h1>
+            Discover Your
+            <span class="gradient-text">Career DNA</span>
+        </h1>
+
+        <p class="hero-description">
+            Decode your skills, explore your potential,
+            and discover the career path written in your DNA.
+        </p>
+
+        <div class="hero-features">
+            <span>🧠 AI Powered</span>
+            <span>⚡ Smart Analysis</span>
+            <span>🚀 Career Growth</span>
+        </div>
+
+    </div>
+
+    <div class="hero-glow"></div>
+
+</section>
+
+
+<!-- CAREER FORM SECTION -->
+<section class="form-section">
+
+    <div class="form-card glass-card">
+
+        <div class="form-heading">
+
+            <span class="form-icon">🧬</span>
+
+            <h2>
+                Build Your
+                <span class="gradient-text">Career Profile</span>
+            </h2>
+
+            <p>
+                Tell us about yourself and select your skills
+                to discover your ideal career.
+            </p>
+
+        </div>
+
+
+        <form action="/recommend" method="POST">
+
+            <!-- NAME -->
+            <div class="input-group">
+
+                <label for="name">
+                    👤 Your Name
+                </label>
+
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+            </div>
+
+
+            <!-- SKILLS -->
+            <div class="skills-heading">
+
+                <h3>⚡ Select Your Skills</h3>
+
+                <p>
+                    Choose the technical skills you already know.
+                </p>
+
+            </div>
+
+
+            <div class="skills-grid">
+
+                {% for skill in skills %}
+
+                <label class="skill-option">
+
+                    <input type="checkbox" name="skills" value="{{ skill }}">
+
+                    <span class="skill-name">
+                        {{ skill }}
+                    </span>
+
+                </label>
+
+                {% endfor %}
+
+            </div>
+
+
+            <!-- SUBMIT BUTTON -->
+            <button type="submit" class="neural-submit">
+
+                <span>Discover My Career</span>
+
+                <span class="arrow">→</span>
+
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- BOTTOM FEATURES -->
+<section class="feature-section">
+
+    <div class="feature-card glass-card">
+        <div class="feature-icon">🧠</div>
+        <h3>AI Career Analysis</h3>
+        <p>Understand your strengths and abilities.</p>
+    </div>
+
+    <div class="feature-card glass-card">
+        <div class="feature-icon">📊</div>
+        <h3>Smart Skill Matching</h3>
+        <p>Find careers matching your selected skills.</p>
+    </div>
+
+    <div class="feature-card glass-card">
+        <div class="feature-icon">🚀</div>
+        <h3>Career Roadmap</h3>
+        <p>Build a clear path towards your dream career.</p>
+    </div>
+
+</section>
+
+{% endblock %}

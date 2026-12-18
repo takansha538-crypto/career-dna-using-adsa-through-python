@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="hero">
+    <p class="tag">YOUR CAREER JOURNEY</p>
+    <h1>{{ career.name }}</h1>
+    <p>{{ career.description }}</p>
+    <h3>Complete Learning Roadmap</h3>
+    <p>Click any skill to explore its complete course.</p>
+</section>
+
+<div class="learning-grid">
+
+    {% for skill in career.roadmap %}
+
+    <div class="learning-card">
+        <div class="skill-icon">📚</div>
+
+        <h2>{{ skill }}</h2>
+
+        <p>
+            Learn {{ skill }} with daily lessons
+            and practical tasks.
+        </p>
+
+        <a class="button-link" href="{{ url_for('learn_skill', skill_slug=skill|lower|replace(' ', '-')) }}">
+            Explore Complete Course →
+        </a>
+    </div>
+
+    {% endfor %}
+
+</div>
+
+<a href="/" class="button-link">← Back to Home</a>
+
+{% endblock %}
