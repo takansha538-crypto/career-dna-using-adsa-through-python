@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+    <p class="tag">CAREER ANALYSIS</p>
+    <h1>Hello, {{ name }}!</h1>
+    <p>These careers match your current skills.</p>
+</section>
+
+<div class="career-list">
+    {% for career in careers %}
+    <div class="career-card">
+        <h2>{{ career.name }}</h2>
+        <p>{{ career.description }}</p>
+
+        <div class="score">
+            {{ career.match_score }}% Match
+        </div>
+
+        <h4>Skills to improve</h4>
+        {% if career.skill_gap %}
+        <p>{{ career.skill_gap | join(", ") }}</p>
+        {% else %}
+        <p>You have all the listed skills!</p>
+        {% endif %}
+
+        <a class="button-link" href="{{ url_for('roadmap', career_name=career.name) }}">
+            View Learning Roadmap
+        </a>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

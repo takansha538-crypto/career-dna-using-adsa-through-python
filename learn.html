@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="hero">
+    <p class="tag">COMPLETE SKILL COURSE</p>
+    <h1>{{ plan.title }}</h1>
+    <p>Duration: {{ plan.duration }}</p>
+    <p>Learn step by step with daily lessons and practical tasks.</p>
+</section>
+
+<div class="course-container">
+
+    <h2>Daily Learning Plan</h2>
+
+    {% for day, topic, description in plan.days %}
+
+    <div class="day-card">
+        <div class="day-number">{{ day }}</div>
+
+        <div class="day-content">
+            <h3>{{ topic }}</h3>
+            <p>{{ description }}</p>
+        </div>
+
+        <label class="complete-label">
+            <input type="checkbox">
+            Completed
+        </label>
+    </div>
+
+    {% endfor %}
+
+    <div class="resources-card">
+        <h2>Free Courses & Learning Resources</h2>
+
+        {% for title, url in plan.courses %}
+
+        <div class="resource-item">
+            <span>🎓 {{ title }}</span>
+            <a href="{{ url }}" target="_blank" rel="noopener noreferrer">
+                Start Learning →
+            </a>
+        </div>
+
+        {% endfor %}
+    </div>
+
+    <a href="javascript:history.back()" class="button-link">
+        ← Back to Roadmap
+    </a>
+
+</div>
+
+{% endblock %}
