@@ -1,0 +1,92 @@
+[
+    {
+        "name": "Python Developer",
+        "description": "Develop applications using Python programming.",
+        "skills": [
+            "Python",
+            "SQL",
+            "Problem Solving",
+            "Git"
+        ],
+        "roadmap": [
+            "Python Basics",
+            "Data Structures",
+            "SQL",
+            "Flask",
+            "Git"
+        ]
+    },
+    {
+        "name": "Data Analyst",
+        "description": "Analyze data and generate useful business insights.",
+        "skills": [
+            "Python",
+            "SQL",
+            "Excel",
+            "Statistics",
+            "Data Visualization"
+        ],
+        "roadmap": [
+            "Python",
+            "Statistics",
+            "SQL",
+            "Pandas",
+            "Data Visualization"
+        ]
+    },
+    {
+        "name": "AI/ML Engineer",
+        "description": "Build intelligent systems using machine learning.",
+        "skills": [
+            "Python",
+            "Mathematics",
+            "Machine Learning",
+            "Data Structures",
+            "Statistics"
+        ],
+        "roadmap": [
+            "Python",
+            "Mathematics",
+            "Data Structures",
+            "Machine Learning",
+            "Deep Learning"
+        ]
+    },
+    {
+        "name": "Web Developer",
+        "description": "Create interactive websites and web applications.",
+        "skills": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Python",
+            "SQL"
+        ],
+        "roadmap": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Python",
+            "Flask",
+            "SQL"
+        ]
+    },
+    {
+        "name": "Software Engineer",
+        "description": "Design, develop, and maintain software applications.",
+        "skills": [
+            "Python",
+            "Data Structures",
+            "Algorithms",
+            "SQL",
+            "Git"
+        ],
+        "roadmap": [
+            "Programming",
+            "Data Structures",
+            "Algorithms",
+            "SQL",
+            "Software Projects"
+        ]
+    }
+]
