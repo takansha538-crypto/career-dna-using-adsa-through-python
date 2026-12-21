@@ -6,14 +6,11 @@ from algorithms.learning_roadmap import get_learning_plan
 
 from database import initialize_database, save_student
 
-from career_matching import (
+from algorithms.career_matching import (
     calculate_match,
     find_skill_gap
 )
-
-from ranking import rank_careers
-
-
+from algorithms.ranking import rank_careers
 app = Flask(__name__)
 
 # Initialize database
